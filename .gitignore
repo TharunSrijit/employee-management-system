@@ -1,0 +1,16 @@
+myvirtualenv/
+.venv/
+venv/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+emsapiproj/emsapiproj/settings.py
+*.zip
+*.rtf
